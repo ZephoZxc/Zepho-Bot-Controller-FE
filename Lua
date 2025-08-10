@@ -1,0 +1,21 @@
+local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/xHeptc/Kavo-UI-Library/main/source.lua"))()
+local Window = Library.CreateLib("Zepho Bot Controller FE", "DarkTheme")
+
+local Tab = Window:NewTab("Target")
+local Section = Tab:NewSection("Target")
+local Tab2 = Window:NewTab("Chat")
+local Section2 = Tab2:NewSection("Chat")
+local Tab3 = Window:NewTab("UI")
+local Section3 = Tab3:NewSection("UI")
+
+Section:NewButton("XK5NG", "Universal Da Hood Script", function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/ZephoZxc/XK5NG/refs/heads/main/XK5NG", true))()
+end)
+
+Section2:NewButton("FE Chat Art V1", "FE Chat Art V1", function()
+    loadstring(game:HttpGet('https://pastebin.com/raw/q6WWVCKC'))()
+end)
+
+Section3:NewKeybind("Hide", "Hide", Enum.KeyCode.K, function()
+	Library:ToggleUI()
+end)
